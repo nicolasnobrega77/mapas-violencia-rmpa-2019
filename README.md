@@ -16,8 +16,9 @@ Os mapas integram a publicação [“Três mulheres sofrem violência a cada hor
 
 - pesquisa, organização e análise de dados públicos;
 - apoio à construção dos indicadores territoriais;
-- desenvolvimento dos três mapas e preparação da publicação em ambiente web;
-- uso de RStudio no fluxo de tratamento e análise;
+- desenvolvimento dos três mapas interativos com Leaflet e a base cartográfica do OpenStreetMap;
+- uso de RStudio no fluxo de tratamento, análise e publicação;
+- geração das páginas HTML por meio de R Markdown;
 - comunicação visual de dados para apoiar o debate sobre políticas públicas.
 
 ## Fonte e recorte dos dados
@@ -29,6 +30,9 @@ Durante minha atuação na Unisinos também trabalhei com microdados públicos, 
 ## Tecnologias e competências demonstradas
 
 - R e RStudio;
+- R Markdown para geração dos documentos HTML;
+- Leaflet para construção dos mapas interativos;
+- OpenStreetMap como base cartográfica;
 - tratamento e análise de dados públicos;
 - indicadores socioeconômicos e territoriais;
 - visualização geográfica;
